@@ -1,0 +1,6 @@
+opencv-python-headless>=4.10
+numpy>=1.26
+Pillow>=10.1
+rplidar-roboticia==0.9.5
+pyserial==3.5
+belay==0.30.1

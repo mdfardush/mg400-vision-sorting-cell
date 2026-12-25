@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# created by the app on your computer
+logs/
+safety.json
+last_project.json
+last_project.bad.json
